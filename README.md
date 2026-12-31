@@ -42,12 +42,6 @@ jobs:
 >
 > See the [Vale documentation][2] for more information.
 
-> [!TIP]
-> To use it with asciidoc add the following step to your workflow before calling `vale-action`:
-> ```yaml
->       - name: Install Asciidoctor
->         run: sudo apt-get install -y asciidoctor
-
 The action runs on the Linux, macOS, and Windows runners, on both x86-64 and
 ARM. The one gap is Windows on ARM, which Vale has no build for.
 
