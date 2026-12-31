@@ -42,12 +42,6 @@ jobs:
 >
 > See the [Vale documentation][2] for more information.
 
-> [!TIP]
-> To use it with asciidoc add the following step to your workflow before calling `vale-action`:
-> ```yaml
->       - name: Install Asciidoctor
->         run: sudo apt-get install -y asciidoctor
-
 The action runs on the Linux, macOS, and Windows runners, on both x86-64 and
 ARM. The one gap is Windows on ARM, which Vale has no build for.
 
@@ -223,7 +217,7 @@ with:
   fail_level: warning
 ```
 
-Needs `reviewdog` 0.21.0 or later; see [`reviewdog_version`](#reviewdog_version-default-0210).
+Needs `reviewdog` 0.21.0 or later; see [`reviewdog_version`](#reviewdog_version-default-0213).
 
 ### `filter_mode` (default: added)
 
@@ -333,14 +327,14 @@ with:
   debug: true
 ```
 
-### `reviewdog_version` (default: 0.21.0)
+### `reviewdog_version` (default: 0.21.3)
 
 The `reviewdog` release to install. The action checks each download against
 the release's published checksums.
 
 ```yaml
 with:
-  reviewdog_version: 0.21.0
+  reviewdog_version: 0.21.3
 ```
 
 ### `reviewdog_url` (default: "")

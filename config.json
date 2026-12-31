@@ -5,8 +5,13 @@
   "action_type": "node",
   "upstream": {
     "repository": "vale-cli/vale-action",
-    "synced_tag": "v3.0.0",
-    "synced_commit": "518a9136acc6e6668ce7c00d367051e0941e87ff",
+    "synced_tag": "v3.0.1",
+    "synced_commit": "c8d0903ea2284a85b26b152d5527817dab41f796",
     "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.12.1",
+    "node_version": "24",
+    "script": "build"
   }
 }
